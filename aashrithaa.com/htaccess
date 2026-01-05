@@ -1,0 +1,11 @@
+RewriteEngine On
+
+
+# Remove .php extension from URLs
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /(.+)\.php\ HTTP [NC]
+RewriteRule ^(.+)\.php$ /$1 [R=301,L]
+
+# Internally rewrite URLs without .php extension
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.*)$ $1.php [L]
+RewriteRule ^blog/premium-residential-plots-in-mysore-road$ premium-residential-plots-in-mysore-road.php [L,QSA]

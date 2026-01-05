@@ -1,0 +1,37 @@
+RewriteEngine On
+
+
+
+
+# Remove .php extension from URLs
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /(.+)\.php\ HTTP [NC]
+RewriteRule ^(.+)\.php$ /$1 [R=301,L]
+
+# Internally rewrite URLs without .php extension
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.*)$ $1.php [L]
+RewriteRule ^blog/premium-residential-plots-in-mysore-road$ premium-residential-plots-in-mysore-road.php [L,QSA]
+
+RewriteRule ^blog/premium-residential-plots-in-mysore$ premium-residential-plots-in-mysore.php [L,QSA]
+
+RewriteRule ^blog/premium-villa-plots-for-sale-in-jigani$ premium-villa-plots-for-sale-in-jigani.php [L,QSA]
+
+RewriteRule ^blog/bda-approved-plots-near-kengeri$ bda-approved-plots-near-kengeri.php [L,QSA]
+RewriteRule ^blog/villa-plots-for-sale-near-jigani$ villa-plots-for-sale-near-jigani.php [L,QSA]
+RewriteRule ^blog/villa-plots-in-jigani$ villa-plots-in-jigani.php [L,QSA]
+
+RewriteRule ^blog/plots-for-sale-in-mysore-road-bangalore$ plots-for-sale-in-mysore-road-bangalore.php [L,QSA]
+
+RewriteRule ^blog/luxury-villa-plots-for-sale-near-jigani$ luxury-villa-plots-for-sale-near-jigani.php [L,QSA]
+
+
+
+RewriteRule ^blog/luxury-villa-plots-for-sale-near-jigani$ luxury-villa-plots-for-sale-near-jigani.php [L,QSA]
+RewriteRule ^blog/premium-villa-plots-in-mysore-road$ premium-villa-plots-in-mysore-road.php [L,QSA]
+
+RewriteRule ^blog/plot-investment-in-bengaluru-mysore-expressway$ plot-investment-in-bengaluru-mysore-expressway.php [L,QSA]
+
+RewriteRule ^blog/plot-investment-in-bengaluru-mysore-expressway$ plot-investment-in-bengaluru-mysore-expressway.php [L,QSA]
+
+
+RewriteRule ^blog/plot-for-sale-in-mysore-road-bangalore$ plot-for-sale-in-mysore-road-bangalore.php [L,QSA]
